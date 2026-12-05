@@ -42,9 +42,7 @@ export default function Skills() {
             <SkillCard
               skill="More"
               logo={
-                <span className="font-jetbrain text-lg text-white">
-                  &amp;
-                </span>
+                <span className="font-jetbrain text-lg text-white">&amp;</span>
               }
               contClass="min-w-[150px] md:min-w-[180px]"
               shadow="#86efac"
