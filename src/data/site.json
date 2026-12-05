@@ -1,10 +1,19 @@
 {
-  "resumeUrl": "https://drive.google.com/file/d/1GcN-VUDE5JpP22U3dita090CELFrHYlZ/view?usp=sharing",
+  "resumeUrl": "https://drive.google.com/file/d/1hz6m1Ci8QRSnyxJUaa8rSldRojtJlgzt/view?usp=sharing",
   "github": "https://github.com/Virenishere",
   "linkedin": "https://linkedin.com/in/virenderprasad",
   "twitter": "https://x.com/virenishere",
   "email": "virender288@gmail.com",
-  "tagline": "shipping backends that don't break at 3am",
+  "phone": "+91 8376036852",
+  "location": "Delhi, India",
+  "portfolioUrl": "https://virenishere.vercel.app",
+  "tagline": "AI & Full-Stack Engineer building scalable SaaS and backend systems",
+  "education": {
+    "degree": "B.Tech (ECE)",
+    "institution": "Govind Ballabh Pant Institute of Engineering and Technology",
+    "startDate": "Jul 2017",
+    "endDate": "Sep 2021"
+  },
   "discord": {
     "userId": "614769089239449600",
     "username": "virenishereee",

@@ -2,6 +2,7 @@ import React from 'react';
 import { Javascript } from '@/assets/logos/javascript';
 import { Typescript } from '@/assets/logos/typescript';
 import { Python } from '@/assets/logos/python';
+import { Fastapi } from '@/assets/logos/fastapi';
 import { React as ReactIcon } from '@/assets/logos/react';
 import { Next } from '@/assets/logos/next';
 import { Nodejs } from '@/assets/logos/nodejs';
@@ -17,7 +18,6 @@ import { Redis } from '@/assets/logos/redis';
 import { Bash } from '@/assets/logos/bash';
 import { Git } from '@/assets/logos/git';
 import { Convex } from '@/assets/logos/convex';
-import { Sql } from '@/assets/logos/sql';
 import { CiCd } from '@/assets/logos/cicd';
 
 export type Skill = {
@@ -31,53 +31,53 @@ export type SkillRow = {
   skills: Skill[];
 };
 
-// 20 skills arranged as a true inverted pyramid: 6 → 5 → 4 → 3 → 2
-// + a single "& More" pill as the bottom tip.
+// 20 skills arranged as an inverted pyramid: 6 → 5 → 4 → 3 → 2
+// Python, FastAPI, Node.js first, followed by the rest of the stack.
 export const skillRows: SkillRow[] = [
   {
-    shadow: '#CAA6F7',
+    shadow: '#86efac',
     minWidth: 'min-w-[90px] md:min-w-[115px]',
     skills: [
-      { name: 'JavaScript', logo: <Javascript /> },
-      { name: 'TypeScript', logo: <Typescript /> },
       { name: 'Python', logo: <Python /> },
-      { name: 'SQL', logo: <Sql /> },
+      { name: 'FastAPI', logo: <Fastapi /> },
+      { name: 'Node.js', logo: <Nodejs /> },
+      { name: 'TypeScript', logo: <Typescript /> },
       { name: 'React', logo: <ReactIcon /> },
-      { name: 'NextJs', logo: <Next /> },
+      { name: 'Next.js', logo: <Next /> },
     ],
   },
   {
-    shadow: '#34c07c',
+    shadow: '#bbf7d0',
     minWidth: 'min-w-[100px] md:min-w-[130px]',
     skills: [
-      { name: 'Node.js', logo: <Nodejs /> },
       { name: 'Express', logo: <Express /> },
+      { name: 'JavaScript', logo: <Javascript /> },
+      { name: 'AI / LLM', logo: <Ai /> },
+      { name: 'Postgres', logo: <Postgressql /> },
+      { name: 'MongoDB', logo: <Mongodb /> },
+    ],
+  },
+  {
+    shadow: '#a7f3d0',
+    minWidth: 'min-w-[115px] md:min-w-[150px]',
+    skills: [
+      { name: 'Redis', logo: <Redis /> },
+      { name: 'Convex', logo: <Convex /> },
+      { name: 'Docker', logo: <Docker /> },
       { name: 'AWS', logo: <Aws /> },
+    ],
+  },
+  {
+    shadow: '#86efac',
+    minWidth: 'min-w-[130px] md:min-w-[170px]',
+    skills: [
+      { name: 'CI/CD', logo: <CiCd /> },
       { name: 'Cloudflare', logo: <Cloudflare /> },
       { name: 'Vercel', logo: <Vercel /> },
     ],
   },
   {
-    shadow: '#2da4b9',
-    minWidth: 'min-w-[115px] md:min-w-[150px]',
-    skills: [
-      { name: 'Docker', logo: <Docker /> },
-      { name: 'MongoDB', logo: <Mongodb /> },
-      { name: 'Postgres', logo: <Postgressql /> },
-      { name: 'Redis', logo: <Redis /> },
-    ],
-  },
-  {
-    shadow: '#dcab70',
-    minWidth: 'min-w-[130px] md:min-w-[170px]',
-    skills: [
-      { name: 'Convex', logo: <Convex /> },
-      { name: 'AI-SDK', logo: <Ai /> },
-      { name: 'CI/CD', logo: <CiCd /> },
-    ],
-  },
-  {
-    shadow: '#dc8070',
+    shadow: '#ffffff',
     minWidth: 'min-w-[150px] md:min-w-[200px]',
     skills: [
       { name: 'Bash', logo: <Bash /> },

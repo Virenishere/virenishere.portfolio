@@ -26,7 +26,7 @@ const FooterLinks = [
 export const Footer = () => {
   return (
     <SectionWrapper>
-      <footer className="text-white flex flex-col gap-4 md:gap-0 md:flex-row justify-between items-center border-t-[1px] pt-6 pb-20 md:pb-8 md:py-8 mt-12 border-cyan-200/10 border-solid rounded-md">
+      <footer className="text-white flex flex-col gap-4 md:gap-0 md:flex-row justify-between items-center border-t-[1px] pt-6 pb-20 md:pb-8 md:py-8 mt-12 border-green-300/25 border-solid rounded-md">
         <div className="flex flex-wrap justify-center items-center gap-8 sm:gap-12">
           {FooterLinks.map((link, index) => (
             <Tip tip={link.tip} key={index}>

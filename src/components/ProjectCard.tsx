@@ -11,11 +11,11 @@ export const ProjectCard = (project: Project) => {
     <motion.div
       whileHover={{ translateY: -2, scale: 1.01 }}
       whileTap={{ scale: 0.97 }}
-      className="cursor-pointer flex flex-col gap-3 px-4 py-4 bg-stone-800/20 border-cyan-300/30 border-solid border-[1px] rounded-xl backdrop-blur-sm hover:border-cyan-300/60 transition-colors min-h-[180px]"
+      className="cursor-pointer flex flex-col gap-3 px-4 py-4 bg-black/80 border-green-300/35 border-solid border-[1px] rounded-xl backdrop-blur-sm hover:border-green-300/80 transition-colors min-h-[180px]"
     >
       <div className="flex justify-between items-center w-full">
         <div className="flex justify-start items-center gap-2">
-          <div className="w-3.5 h-3.5 rounded-full bg-cyan-500/30 border border-cyan-400/50" />
+          <div className="w-3.5 h-3.5 rounded-full bg-green-300/30 border border-green-300/60" />
           <h4 className="font-jetbrain text-xs md:text-sm text-white">
             virenishere
           </h4>
@@ -28,10 +28,10 @@ export const ProjectCard = (project: Project) => {
           )}
           {project?.featured && (
             <Tip tip="it is live">
-              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border border-green-400/40 bg-green-500/10 text-green-300 text-[10px] md:text-[11px] font-jetbrain tracking-wide">
+              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border border-green-300/40 bg-green-300/10 text-green-300 text-[10px] md:text-[11px] font-jetbrain tracking-wide">
                 <span className="relative flex h-1.5 w-1.5">
-                  <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 animate-ping" />
-                  <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-green-400" />
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-green-300 opacity-75 animate-ping" />
+                  <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-green-300" />
                 </span>
                 live
               </span>
@@ -68,14 +68,14 @@ export const ProjectCard = (project: Project) => {
         <h1 className="text-base md:text-lg font-grotesk leading-tight">
           <Tip tip={project?.tip || ''}>{project.title}</Tip>
         </h1>
-        <p className="text-xs md:text-sm font-grotesk text-gray-300 leading-snug line-clamp-3">
+        <p className="text-xs md:text-sm font-grotesk text-white/80 leading-snug line-clamp-3">
           {project.description}
         </p>
       </div>
 
       <div className="flex justify-start items-start gap-2 mt-auto">
         <div className="pt-1.5">
-          <div className="h-1.5 w-1.5 bg-cyan-300 rounded-full" />
+          <div className="h-1.5 w-1.5 bg-green-300 rounded-full" />
         </div>
         <div className="flex flex-wrap gap-x-1.5">
           {project.lang.map((lang, index) => (

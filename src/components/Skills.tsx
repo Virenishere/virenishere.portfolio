@@ -15,9 +15,9 @@ export default function Skills() {
       >
         <Tip tip="there's more trust me" className="self-center">
           <h1 className="font-jetbrain text-center text-3xl sm:text-4xl md:text-5xl mb-10 sm:mb-14 md:mb-16">
-            <span className="text-green-300">code</span>
-            <span className="text-foreground">:</span>
-            <span className="text-cyan-300">skills</span>
+            <span className="text-white">code</span>
+            <span className="text-green-300">:</span>
+            <span className="text-green-300">skills</span>
           </h1>
         </Tip>
 
@@ -42,12 +42,12 @@ export default function Skills() {
             <SkillCard
               skill="More"
               logo={
-                <span className="font-jetbrain text-lg text-gray-200">
+                <span className="font-jetbrain text-lg text-white">
                   &amp;
                 </span>
               }
               contClass="min-w-[150px] md:min-w-[180px]"
-              shadow="#dc8070"
+              shadow="#86efac"
             />
           </div>
         </div>

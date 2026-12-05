@@ -58,14 +58,15 @@ export default function ReachMe() {
 
   return (
     <div className="w-full min-w-0">
-      <h1 className="text-sky-200/95 font-bold font-grotesk md:before:content-['///'] before:h-[300px] before:text-[175px] before:text-gray-500/50 before:font-[700] before:-z-10 before:select-none before:translate-x-[-100%] before:translate-y-[-20%] webkit_text_stroke before:opacity-[0.25] before:tracking-[-0.1em] before:absolute text-[44px] xs:text-[52px] sm:text-6xl md:text-7xl lg:text-8xl relative break-words leading-[1.05]">
+      <h1 className="text-green-300 drop-shadow-[0_0_24px_rgba(134,239,172,0.18)] font-bold font-grotesk md:before:content-['///'] before:h-[300px] before:text-[175px] before:text-green-300/30 before:font-[700] before:-z-10 before:select-none before:translate-x-[-100%] before:translate-y-[-20%] webkit_text_stroke before:opacity-[0.25] before:tracking-[-0.1em] before:absolute text-[44px] xs:text-[52px] sm:text-6xl md:text-7xl lg:text-8xl relative break-words leading-[1.05]">
         {AboutMe.FirstName}
       </h1>
-      <div className="flex flex-col gap-3 sm:gap-4 mt-4 sm:mt-5 md:px-3">
-        <h3 className="font-jetbrain text-base sm:text-lg md:text-2xl">
+      <div className="flex flex-col gap-2.5 sm:gap-3 mt-4 sm:mt-5 md:px-3">
+        <h3 className="font-jetbrain text-base sm:text-lg md:text-2xl text-white">
+          <span className="text-green-300 mr-2">&gt;</span>
           {AboutMe.Role}.
         </h3>
-        <h3 className="font-jetbrain text-base sm:text-lg md:text-2xl">
+        <h3 className="font-jetbrain text-sm sm:text-base md:text-xl text-green-200/80">
           {AboutMe.ShortIntro}
         </h3>
       </div>
@@ -99,16 +100,16 @@ export default function ReachMe() {
                 }}
                 className="flex justify-center items-center"
               >
-                <div className="border-solid border-2 shadow-2xl border-red-300 flex justify-center items-center px-4 absolute top-[-60px] z-[10] bg-[#ffbe6f] rounded-xl ml-[1px]">
-                  <span className="text-stone-800 font-grotesk text-base">
+                <div className="border-solid border-2 shadow-2xl border-green-200 flex justify-center items-center px-4 absolute top-[-60px] z-[10] bg-green-300 rounded-xl ml-[1px]">
+                  <span className="text-black font-grotesk text-base">
                     {icon.name}
                   </span>
-                  <div className="w-0 h-0 absolute top-[30px] left-1/2 transform -translate-x-1/2 border-l-[10px] border-l-transparent border-t-[15px] border-t-[#ffbe6f] border-r-[10px] border-r-transparent"></div>
+                  <div className="w-0 h-0 absolute top-[30px] left-1/2 transform -translate-x-1/2 border-l-[10px] border-l-transparent border-t-[15px] border-t-green-300 border-r-[10px] border-r-transparent"></div>
                 </div>
               </motion.div>
             )}
             <motion.div
-              className="cursor-pointer z-[9] text-white"
+              className="cursor-pointer z-[9] text-green-200/90 hover:text-green-300 transition-colors"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={() => icon?.handler()}
@@ -118,13 +119,13 @@ export default function ReachMe() {
           </div>
         ))}
       </div>
-      <div className="w-full border-solid border-[1px] border-gray-200/20 bg-stone-800/20 max-w-full relative flex items-center justify-start h-[60px] sm:h-[70px] rounded-2xl gap-4 sm:gap-8 mt-4 md:mx-3 pr-12">
-        <div className="w-[10%] min-w-[32px] h-full bg-cyan-500 rounded-tl-2xl rounded-bl-2xl shrink-0" />
-        <h4 className="text-base sm:text-xl md:text-2xl text-cyan-300 font-jetbrain truncate">
+      <div className="w-full border-solid border-[1px] border-green-300/35 bg-black/80 max-w-full relative flex items-center justify-start h-[60px] sm:h-[70px] rounded-2xl gap-4 sm:gap-8 mt-4 md:mx-3 pr-12">
+        <div className="w-[10%] min-w-[32px] h-full bg-green-300 rounded-tl-2xl rounded-bl-2xl shrink-0" />
+        <h4 className="text-base sm:text-xl md:text-2xl text-green-300 font-jetbrain truncate">
           npx virenishere
         </h4>
         <Clipboard
-          className="cursor-pointer text-cyan-300 p-2 w-fit h-fit absolute right-2 md:right-4 rounded-xl border-solid border-[1px] border-gray-200/20 hover:bg-cyan-400/10 transition"
+          className="cursor-pointer text-green-300 p-2 w-fit h-fit absolute right-2 md:right-4 rounded-xl border-solid border-[1px] border-green-300/35 hover:bg-green-300/10 transition"
           size={20}
           onClick={() => {
             navigator.clipboard.writeText('npx virenishere');

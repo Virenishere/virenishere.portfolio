@@ -36,13 +36,13 @@ export default function MobileNavbar() {
           initial={{ y: '100%', opacity: 0 }}
           animate={{ y: '0%', opacity: 1 }}
           exit={{ y: '100%', opacity: 0, transition: { duration: 0.5 } }}
-          className="fixed bottom-0 z-[100000000000] flex flex-col md:hidden justify-evenly items-center py-4 bg-stone-800 rounded-tr-2xl rounded-tl-2xl h-fit w-full"
+          className="fixed bottom-0 z-[100000000000] flex flex-col md:hidden justify-evenly items-center py-4 bg-black/95 border-t border-green-300/30 rounded-tr-2xl rounded-tl-2xl h-fit w-full"
         >
           <div className="h-full flex justify-evenly items-center w-full">
             {icons.map((icon, index) => (
               <div
                 key={index}
-                className={`flex cursor-pointer justify-center items-center p-2 rounded-full ${selected === icon.to ? 'bg-stone-600' : ''}`}
+                className={`flex cursor-pointer justify-center items-center p-2 rounded-full ${selected === icon.to ? 'bg-green-300/20 text-green-300' : ''}`}
               >
                 <Link
                   to={icon.to}

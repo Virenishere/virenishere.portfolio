@@ -63,7 +63,7 @@ export default function CursorAnimation() {
       ref={cursorRef}
       style={{ willChange: 'transform' }}
       className={cn(
-        'pointer-events-none fixed top-0 left-0 z-[60] hidden md:block rounded-full border-[3px] border-purple-500 bg-transparent transition-[width,height,opacity] duration-150',
+        'pointer-events-none fixed top-0 left-0 z-[60] hidden md:block rounded-full border-[3px] border-green-300 bg-transparent transition-[width,height,opacity] duration-150',
         isClicked ? 'w-7 h-7' : 'w-10 h-10',
         isVisible ? 'opacity-100' : 'opacity-0'
       )}

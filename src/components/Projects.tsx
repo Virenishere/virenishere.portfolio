@@ -12,9 +12,9 @@ export default function Projects() {
       <div className="flex justify-center items-center flex-col" id="projects">
         <Tip tip="Some of the works I did" className="self-center">
           <h1 className="font-jetbrain text-center text-3xl sm:text-4xl md:text-5xl mb-10 sm:mb-14 md:mb-16">
-            <span className="text-green-300">code</span>
-            <span className="text-foreground">:</span>
-            <span className="text-cyan-300">projects</span>
+            <span className="text-white">code</span>
+            <span className="text-green-300">:</span>
+            <span className="text-green-300">projects</span>
           </h1>
         </Tip>
         <div className="flex justify-center items-center w-full">

@@ -1,5 +1,51 @@
 [
   {
+    "id": "linkedin-outreach-crm",
+    "title": "AI-Powered LinkedIn Outreach & CRM Platform",
+    "tip": "Automated LinkedIn outreach & lead management",
+    "description": "AI-powered LinkedIn outreach and CRM platform with Kanban lead management, Unipile API integration, AI-driven lead scoring, personalized messaging, Redis/BullMQ async campaign processing, n8n workflows, and AWS CI/CD deployment.",
+    "lang": [
+      "Python",
+      "Node.js",
+      "Express.js",
+      "React",
+      "PostgreSQL",
+      "OpenAI API",
+      "Redis",
+      "BullMQ",
+      "Unipile",
+      "n8n",
+      "AWS",
+      "GitHub Actions"
+    ],
+    "githubLinks": [
+      {
+        "label": "BE",
+        "url": "https://github.com/connect-bloq6/LinkedIn-BE"
+      },
+      {
+        "label": "FE",
+        "url": "https://github.com/connect-bloq6/LinkedIn-FE"
+      }
+    ]
+  },
+  {
+    "id": "shapecrate",
+    "title": "Shapecrate",
+    "tip": "Open-Source UI Component Library",
+    "description": "Open-source UI component library built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and Bun Workspaces, featuring an interactive playground with live accent/radius customization and copy-paste HTML, React, and CSS previews.",
+    "lang": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Bun Workspaces",
+      "Zustand"
+    ],
+    "link": "https://shapecrate.vercel.app",
+    "featured": true
+  },
+  {
     "id": "nextflow",
     "title": "NextFlow",
     "tip": "Workflow automation platform",
@@ -13,7 +59,7 @@
     "id": "dumpsxpert",
     "title": "DumpsXpert",
     "tip": "IT certification e-commerce & exam platform",
-    "description": "A production Next.js 14 storefront and exam platform for IT certification content, with a timed online exam engine, a schema-driven admin CMS across 40+ collections, Razorpay + PayPal checkout with server-side verification, and a mobile/SEO pipeline (dynamic sitemap, ISR, bundle analysis).",
+    "description": "A production Next.js 14 storefront and exam platform for IT certification content, with a timed online exam engine, a schema-driven admin CMS across 40+ collections, Razorpay + PayPal checkout with server-side verification, and a mobile/SEO pipeline.",
     "lang": [
       "Next.js",
       "React",
@@ -23,7 +69,7 @@
       "Razorpay",
       "PayPal",
       "Cloudinary",
-      "Tailwind"
+      "Tailwind CSS"
     ],
     "link": "https://www.dumpsxpert.com/",
     "featured": true
@@ -32,9 +78,9 @@
     "id": "brainpin",
     "title": "BrainPin",
     "tip": "Full-stack content management system",
-    "description": "A RESTful Express + MongoDB backend with JWT-based stateless auth, Zod validation and bcryptjs hashing. Tuned indexing keeps read latency under 200ms; the React frontend uses Zustand, Radix UI and Framer Motion with full theme support.",
+    "description": "A RESTful Express + MongoDB backend with JWT-based stateless auth, Zod validation and bcryptjs hashing. Tuned indexing keeps read latency under 200ms; the React frontend uses Zustand, Radix UI and Framer Motion.",
     "lang": [
-      "Express",
+      "Express.js",
       "MongoDB",
       "JWT",
       "Zod",
@@ -53,47 +99,17 @@
     "tip": "AI-powered resume builder",
     "description": "A modular Node.js + TypeScript content generation pipeline that parses user input, invokes LLM APIs and produces a complete resume draft in under 10 seconds, with a Cerebras-backed Python microservice for context-aware suggestions.",
     "lang": [
-      "TypeScript",
-      "Node.js",
-      "Cerebras LLM",
       "Python",
+      "Node.js",
+      "TypeScript",
+      "Cerebras LLM",
       "React",
-      "Tailwind",
+      "Tailwind CSS",
       "Zustand",
       "Framer Motion"
     ],
     "link": "https://build-folio.vercel.app/",
     "githubLink": "https://github.com/Virenishere/BuildFolio",
     "featured": true
-  },
-  {
-    "id": "linkedin-lead-gen",
-    "title": "LinkedIn Lead Gen SaaS",
-    "tip": "Multi-tenant LinkedIn outbound automation",
-    "description": "A multi-tenant SaaS that automates LinkedIn outbound via a BullMQ + Redis queue engine with per-account rate limits, randomised delays and retry/DLQ handling. Unipile powers send/receive, OpenAI personalises copy, and Socket.IO streams a unified inbox. Billed on Stripe.",
-    "lang": [
-      "TypeScript",
-      "Express",
-      "PostgreSQL",
-      "Prisma",
-      "Redis",
-      "BullMQ",
-      "Socket.IO",
-      "Unipile",
-      "OpenAI",
-      "Stripe",
-      "Next.js",
-      "React"
-    ],
-    "githubLinks": [
-      {
-        "label": "BE",
-        "url": "https://github.com/connect-bloq6/LinkedIn-BE"
-      },
-      {
-        "label": "FE",
-        "url": "https://github.com/connect-bloq6/LinkedIn-FE"
-      }
-    ]
   }
 ]

@@ -52,15 +52,15 @@ export const Tip = ({ tip, name, children, className }: TipProps) => {
           }}
           className="flex justify-center items-center"
         >
-          <div className="border-solid border-2 shadow-2xl border-red-300 flex justify-center items-center px-4 absolute top-[-50px] z-[10] bg-[#ffbe6f] rounded-xl ml-[1px]">
-            <span className="text-stone-800 font-grotesk text-base">{tip}</span>
-            <div className="w-0 h-0 absolute top-[30px] left-1/2 transform -translate-x-1/2 border-l-[10px] border-l-transparent border-t-[15px] border-t-[#ffbe6f] border-r-[10px] border-r-transparent"></div>
+          <div className="border-solid border-2 shadow-2xl border-green-200 flex justify-center items-center px-4 absolute top-[-50px] z-[10] bg-green-300 rounded-xl ml-[1px]">
+            <span className="text-black font-grotesk text-base">{tip}</span>
+            <div className="w-0 h-0 absolute top-[30px] left-1/2 transform -translate-x-1/2 border-l-[10px] border-l-transparent border-t-[15px] border-t-green-300 border-r-[10px] border-r-transparent"></div>
           </div>
         </motion.div>
       )}
 
       <motion.div
-        className="cursor-pointer z-[9] text-[#ffbe6f] rounded-xl w-fit"
+        className="cursor-pointer z-[9] text-green-300 rounded-xl w-fit"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
       >

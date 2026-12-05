@@ -1,8 +1,9 @@
 const AboutMe = {
   FirstName: 'Virender',
   LastName: 'Prasad',
-  Role: 'Full Stack Engineer',
-  ShortIntro: 'Turning ideas into products.',
-  Info: 'Hi, I’m Virender Prasad, a 27-year-old Full Stack Engineer at Binaire Pvt Ltd who enjoys building projects that solve real problems and make things work better. I’m always exploring new technologies and learning skills that help me grow as a developer and improve my coding craft. Outside of work, you’ll usually find me watching anime, reading manga, listening to music, or hitting the gym — balancing creativity, learning, and discipline both in code and in life.',
+  Role: 'AI & Full-Stack Engineer',
+  ShortIntro:
+    'Building AI-powered apps, SaaS platforms & event-driven backends.',
+  Info: 'AI & Full-Stack Engineer with 1.5+ years of software development experience building AI-powered applications, SaaS platforms, and event-driven backend systems. Hands-on experience with Python, FastAPI, TypeScript, React, Node.js, LLM integrations, asynchronous processing, third-party APIs, and cloud deployments.',
 };
 export default AboutMe;

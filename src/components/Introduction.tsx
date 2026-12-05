@@ -35,7 +35,7 @@ export default function Introduction() {
         </div>
         <div className="flex justify-between items-stretch w-full flex-col md:flex-row gap-8">
           <div className="md:w-[50%] w-full min-w-0">
-            <p className="font-jetbrain mb-4 text-2xl text-sky-200/95 md:hidden">
+            <p className="font-jetbrain mb-4 text-2xl text-green-300 md:hidden">
               activity
             </p>
             <DiscordPresence
@@ -46,33 +46,46 @@ export default function Introduction() {
               }
               username={site.discord.username}
               containerClass="bg-transparent px-0 px-2"
-              activityClass="text-cyan-300"
+              activityClass="text-green-300"
               detailContainerClass="gap-1"
-              detailsClass="text-[#ffbe6f]"
-              progressBarClass="bg-[#ffbe6f]"
-              stateClass="text-[#BF9DEA]"
-              userClass="text-[#ffbe6f]"
+              detailsClass="text-white"
+              progressBarClass="bg-green-300"
+              stateClass="text-green-200/80"
+              userClass="text-green-300"
               timeClass="text-green-300"
             />
           </div>
           <div className="md:w-[50%] w-full min-w-0" id="bio">
-            <p className="font-jetbrain mb-4 text-2xl text-sky-200/95 md:hidden">
+            <p className="font-jetbrain mb-4 text-2xl text-green-300 md:hidden">
               bio
             </p>
             <div className="md:ml-6 relative">
               <div
                 aria-hidden
-                className="absolute -inset-px rounded-2xl bg-[radial-gradient(60%_120%_at_50%_0%,rgba(103,232,249,0.18),transparent_70%)] opacity-80 blur-md -z-10"
+                className="absolute -inset-px rounded-2xl bg-[radial-gradient(60%_120%_at_50%_0%,rgba(134,239,172,0.22),transparent_70%)] opacity-80 blur-md -z-10"
               />
-              <div className="relative px-5 py-5 md:px-6 md:py-6 rounded-2xl border border-gray-200/15 bg-stone-900/40 backdrop-blur-sm">
-                <div className="font-grotesk text-base md:text-lg leading-[1.75rem] text-gray-200 select-none">
-                  Hey, I&apos;m Virender — a{' '}
-                  <Tip name="27" tip="yes that's correct" />
-                  -year-old Full Stack Engineer from India. I&apos;m currently
-                  working at <Tip name="Binaire Pvt Ltd" tip="building cool stuff" />.
-                  I love creating tools that help developers move faster and
-                  build smarter. In my free time, you&apos;ll usually find me
-                  watching anime, reading manga, or hitting the gym.
+              <div className="relative px-5 py-5 md:px-6 md:py-6 rounded-2xl border border-green-300/40 bg-green-950/15 backdrop-blur-sm shadow-[0_0_30px_rgba(134,239,172,0.08)]">
+                <div className="flex items-center gap-2 mb-3 font-jetbrain text-xs text-green-300/90">
+                  <span className="h-2 w-2 rounded-full bg-green-300 inline-block" />
+                  <span>~/about.md</span>
+                </div>
+                <div className="font-grotesk text-base md:text-lg leading-[1.75rem] text-white/80 select-none">
+                  Hey, I&apos;m{' '}
+                  <span className="text-white font-medium">Virender</span> — an{' '}
+                  <Tip name="AI & Full-Stack Engineer" tip="1.5+ years exp" />{' '}
+                  from India,{' '}
+                  <Tip
+                    name="open to new opportunities"
+                    tip="let's build together"
+                  />
+                  . Previously at{' '}
+                  <Tip name="Binaire Pvt. Ltd." tip="IRIX Photo Editor v3" />. I
+                  specialize in{' '}
+                  <span className="text-green-300 font-jetbrain">
+                    Python, FastAPI, Node.js, TypeScript &amp; React
+                  </span>
+                  , shipping AI-powered apps, SaaS platforms, and event-driven
+                  backend systems.
                 </div>
               </div>
             </div>

@@ -17,28 +17,29 @@ type StatItem = {
 const stats: StatItem[] = [
   {
     label: 'years building',
-    value: 1,
+    value: 1.5,
     suffix: '+',
-    accent: '#34c07c',
+    accent: '#86efac',
     Icon: Calendar,
   },
   {
-    label: 'production roles',
+    label: 'engineering roles',
     value: 4,
-    accent: '#67e8f9',
+    accent: '#bbf7d0',
     Icon: Briefcase,
   },
   {
-    label: 'platforms integrated',
-    value: 7,
-    accent: '#ffbe6f',
+    label: 'events / burst',
+    value: 80,
+    suffix: 'K',
+    accent: '#ffffff',
     Icon: Layers,
   },
   {
-    label: 'failed-job reduction',
-    value: 90,
-    suffix: '%',
-    accent: '#CAA6F7',
+    label: 'ci/cd deploy time',
+    value: 5,
+    suffix: 'm',
+    accent: '#bbf7d0',
     Icon: TrendingDown,
   },
 ];
@@ -47,6 +48,7 @@ function Counter({ to, suffix }: { to: number; suffix?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: '-50px' });
   const [n, setN] = useState(0);
+  const isDecimal = !Number.isInteger(to);
 
   useEffect(() => {
     if (!inView) return;
@@ -56,12 +58,13 @@ function Counter({ to, suffix }: { to: number; suffix?: string }) {
     const tick = (t: number) => {
       const p = Math.min(1, (t - start) / duration);
       const eased = 1 - Math.pow(1 - p, 3);
-      setN(Math.round(to * eased));
+      const val = to * eased;
+      setN(isDecimal ? Math.round(val * 10) / 10 : Math.round(val));
       if (p < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [inView, to]);
+  }, [inView, to, isDecimal]);
 
   return (
     <span ref={ref}>
@@ -98,7 +101,7 @@ export default function Stats() {
                   borderColor: `${s.accent}55`,
                   boxShadow: `inset 0 1px 0 0 ${s.accent}1a`,
                 }}
-                className="relative flex flex-col gap-1.5 px-4 py-5 md:px-5 md:py-6 rounded-2xl border bg-stone-900/50 backdrop-blur-sm overflow-hidden"
+                className="relative flex flex-col gap-1.5 px-4 py-5 md:px-5 md:py-6 rounded-2xl border bg-black/80 backdrop-blur-sm overflow-hidden"
               >
                 <div className="flex flex-col gap-1.5 min-w-0">
                   <s.Icon
@@ -111,7 +114,7 @@ export default function Stats() {
                   >
                     <Counter to={s.value} suffix={s.suffix} />
                   </span>
-                  <span className="font-jetbrain text-[10px] md:text-xs text-gray-400 tracking-wide">
+                  <span className="font-jetbrain text-[10px] md:text-xs text-white/70 tracking-wide">
                     {s.label}
                   </span>
                 </div>
